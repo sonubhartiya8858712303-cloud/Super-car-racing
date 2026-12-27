@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div id="menu" class="overlay">
+  <div class="lang">
+    <button onclick="setLang('hi')" id="b-hi" class="act">हिंदी</button>
+    <button onclick="setLang('en')" id="b-en">English</button>
+  </div>
+  <h1 id="title">3D सुपर कार रेसिंग</h1>
+  <div class="row">
+    <select id="car-col">
+      <option value="#f8fafc">BMW M4 GT3 (No. 4)</option>
+      <option value="#ffdd59">Lamborghini</option>
+      <option value="#1565c0">Bugatti</option>
+      <option value="#d32f2f">Ferrari</option>
+    </select>
+    <select id="mode">
+      <option value="oneway" id="m-1">वन-वे</option>
+      <option value="twoway" id="m-2">टू-वे</option>
+      <option value="free" id="m-3">फ्री ट्रेनिंग</option>
+    </select>
+  </div>
+  <button id="start" onclick="startGame()">रेस शुरू करें</button>
+</div>
+
+<div id="hud" class="hide">
+  <div class="pill"><span id="t-sc">स्कोर:</span> <b id="sc">0</b> &nbsp;|&nbsp; <span id="t-sp">स्पीड:</span> <b id="sp">0</b> km/h</div>
+  <button id="exit" onclick="resetMenu()">मेन्यू</button>
+</div>
+
+<div id="ctrl" class="hide">
+  <button id="l-btn">◀</button>
+  <button id="r-btn">▶</button>
+  <div class="pedals">
+    <button id="brk">ब्रेक</button>
+    <button id="gas">रेस</button>
+  </div>
+</div>
+
+<canvas id="gameCanvas"></canvas>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
